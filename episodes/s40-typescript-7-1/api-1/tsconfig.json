@@ -7,5 +7,5 @@
     "module": "nodenext",
     "types": ["node"]
   },
-  "include": ["mini-tsc.mts"]
+  "include": ["mini-tsc.mts", "dispose.mts"]
 }
