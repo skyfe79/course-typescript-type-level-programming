@@ -7,5 +7,5 @@
     "module": "nodenext",
     "types": ["node"]
   },
-  "include": ["layers.mts"]
+  "include": ["layers.mts", "what-if.mts"]
 }
