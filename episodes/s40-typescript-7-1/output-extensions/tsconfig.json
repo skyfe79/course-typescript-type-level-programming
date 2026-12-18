@@ -5,7 +5,8 @@
     "outDir": "out",
     "rootDir": ".",
     "types": ["node"],
-    "rewriteRelativeImportExtensions": true
+    "rewriteRelativeImportExtensions": true,
+    "disableDynamicImportExtensionRewriting": true
   },
   "include": ["docs", "src"],
   "contentMappers": [
