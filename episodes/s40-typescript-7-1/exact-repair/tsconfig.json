@@ -5,5 +5,5 @@
     "module": "nodenext",
     "target": "es2024"
   },
-  "include": ["exact-prove.ts", "exact-loose.ts", "exact-wrapped.ts"]
+  "include": ["exact-prove.ts", "exact-loose.ts", "exact-wrapped.ts", "compare.ts"]
 }
