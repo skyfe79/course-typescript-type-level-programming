@@ -17,5 +17,8 @@
   },
   "volta": {
     "node": "26.15.1"
+  },
+  "dependencies": {
+    "core-js": "3.51.0"
   }
 }
