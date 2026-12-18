@@ -33,11 +33,14 @@ function handle(method, params) {
 function transform(content) {
   const fence = /^```ts\n([\s\S]*?)^```$/gm;
   let text = "";
+  const mappings = [];
   for (let m; (m = fence.exec(content)); ) {
     const code = m[1];
+    const originalStart = m.index + m[0].indexOf("\n") + 1;
+    mappings.push([text.length, code.length, originalStart, code.length, 0]);
     text += code + "\n";
   }
-  return { text: text + "export {};\n", extension: ".ts" };
+  return { text: text + "export {};\n", extension: ".ts", mappings };
 }
 
 function respond(id, result) {
