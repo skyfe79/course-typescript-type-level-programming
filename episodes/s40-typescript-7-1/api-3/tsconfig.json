@@ -7,5 +7,5 @@
     "module": "nodenext",
     "types": ["node"]
   },
-  "include": ["walk.mts", "sample.ts"]
+  "include": ["walk.mts", "find-any.mts", "sample.ts"]
 }
