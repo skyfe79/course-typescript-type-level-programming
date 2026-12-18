@@ -1,0 +1,11 @@
+{
+  "name": "md-ts-mapper",
+  "version": "0.0.1",
+  "type": "module",
+  "typescript": {
+    "contentMapper": {
+      "exec": ["node", "./mapper.js"],
+      "extensions": [".md"]
+    }
+  }
+}
