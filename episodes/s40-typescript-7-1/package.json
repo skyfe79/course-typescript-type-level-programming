@@ -15,6 +15,7 @@
   "type": "module",
   "devDependencies": {
     "@types/node": "26.6.12",
+    "css-modules-content-mapper": "0.6.0",
     "typescript": "7.1.2"
   },
   "volta": {
