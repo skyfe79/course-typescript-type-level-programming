@@ -1,0 +1,5 @@
+{
+  "compilerOptions": { "module": "nodenext", "noEmit": true, "strict": true, "types": [] },
+  "include": ["main.ts"],
+  "contentMappers": [{ "package": "css-modules-content-mapper" }]
+}
