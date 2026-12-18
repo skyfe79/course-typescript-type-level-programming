@@ -1,0 +1,11 @@
+{
+  "compilerOptions": {
+    "strict": true,
+    "noEmit": true,
+    "target": "es2026",
+    "lib": ["es2026"],
+    "module": "nodenext",
+    "types": ["node"]
+  },
+  "include": ["app.mts", "runtime-info.mts", "sum-precise.mts", "sum-precise-polyfilled.mts"]
+}
