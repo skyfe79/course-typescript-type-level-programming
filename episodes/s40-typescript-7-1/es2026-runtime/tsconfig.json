@@ -7,5 +7,5 @@
     "module": "nodenext",
     "types": ["node"]
   },
-  "include": ["app.mts"]
+  "include": ["app.mts", "runtime-info.mts"]
 }
