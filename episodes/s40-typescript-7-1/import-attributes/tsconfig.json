@@ -1,0 +1,11 @@
+{
+  "compilerOptions": {
+    "strict": true,
+    "noEmit": true,
+    "target": "es2026",
+    "lib": ["es2026"],
+    "module": "nodenext",
+    "types": ["node"]
+  },
+  "include": ["attributes.d.ts", "read-text.mts", "read-bytes.mts"]
+}
