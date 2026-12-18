@@ -1,0 +1,5 @@
+{
+  "compilerOptions": { "strict": true, "noEmit": true, "types": [] },
+  "include": ["docs"],
+  "contentMappers": [{ "package": "md-ts-mapper" }]
+}
