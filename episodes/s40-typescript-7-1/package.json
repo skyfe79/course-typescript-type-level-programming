@@ -7,7 +7,9 @@
     "test": "echo \"Error: no test specified\" && exit 1",
     "start:runtime": "node es2026-runtime/app.mts",
     "attrs:text": "node --experimental-import-text import-attributes/read-text.mts",
-    "attrs:bytes": "node --experimental-import-text import-attributes/read-bytes.mts"
+    "attrs:bytes": "node --experimental-import-text import-attributes/read-bytes.mts",
+    "check:mappers": "tsc -p content-mappers --runExternalCode",
+    "check:mappers:typo": "tsc -p content-mappers/tsconfig.typo.json --runExternalCode"
   },
   "keywords": [],
   "author": "",
@@ -15,6 +17,7 @@
   "type": "module",
   "devDependencies": {
     "@types/node": "26.6.12",
+    "css-modules-content-mapper": "0.6.0",
     "typescript": "7.1.2"
   },
   "volta": {
