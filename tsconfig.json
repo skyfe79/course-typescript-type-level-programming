@@ -35,6 +35,8 @@
     "episodes/s35-comment-directives/suppressed-with-expect-error.ts",
     // 6.0 컴파일러가 자기 tsconfig로 따로 검사하는 별도 설치 뿌리이므로, 7.0 게이트에서
     // 검사하면 이 폴더에만 설치된 @typescript/typescript6 import를 풀지 못해 실패합니다.
-    "episodes/s33-release-history/legacy-toolchain"
+    "episodes/s33-release-history/legacy-toolchain",
+    // TypeScript 7.1.2가 자기 tsconfig로 따로 검사하는 별도 설치 뿌리이므로 루트 검사에서 제외합니다.
+    "episodes/s40-typescript-7-1"
   ]
 }
