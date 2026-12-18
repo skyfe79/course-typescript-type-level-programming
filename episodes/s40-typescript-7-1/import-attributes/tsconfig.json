@@ -7,5 +7,5 @@
     "module": "nodenext",
     "types": ["node"]
   },
-  "include": ["attributes.d.ts", "read-text.mts", "read-bytes.mts"]
+  "include": ["attributes.d.ts", "read-text.mts", "read-bytes.mts", "loader.mts", "main.mts"]
 }
