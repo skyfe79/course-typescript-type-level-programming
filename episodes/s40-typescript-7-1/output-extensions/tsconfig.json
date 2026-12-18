@@ -1,0 +1,19 @@
+{
+  "compilerOptions": {
+    "strict": true,
+    "module": "nodenext",
+    "outDir": "out",
+    "rootDir": ".",
+    "types": ["node"],
+    "rewriteRelativeImportExtensions": true,
+    "disableDynamicImportExtensionRewriting": true
+  },
+  "include": ["docs", "src"],
+  "contentMappers": [
+    {
+      "package": "md-ts-mapper",
+      "include": ["docs/**/*"],
+      "outputExtensions": { ".md": ".js" }
+    }
+  ]
+}
