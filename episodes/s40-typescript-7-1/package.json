@@ -7,7 +7,8 @@
     "test": "echo \"Error: no test specified\" && exit 1",
     "start:runtime": "node es2026-runtime/app.mts",
     "attrs:text": "node --experimental-import-text import-attributes/read-text.mts",
-    "attrs:bytes": "node --experimental-import-text import-attributes/read-bytes.mts"
+    "attrs:bytes": "node --experimental-import-text import-attributes/read-bytes.mts",
+    "check:mappers": "tsc -p content-mappers --runExternalCode"
   },
   "keywords": [],
   "author": "",
