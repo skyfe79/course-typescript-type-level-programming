@@ -31,7 +31,13 @@ function handle(method, params) {
 }
 
 function transform(content) {
-  return { text: "export {};\n", extension: ".ts" };
+  const fence = /^```ts\n([\s\S]*?)^```$/gm;
+  let text = "";
+  for (let m; (m = fence.exec(content)); ) {
+    const code = m[1];
+    text += code + "\n";
+  }
+  return { text: text + "export {};\n", extension: ".ts" };
 }
 
 function respond(id, result) {
