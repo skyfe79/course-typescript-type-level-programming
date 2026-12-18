@@ -11,6 +11,7 @@
   "contentMappers": [
     {
       "package": "md-ts-mapper",
+      "include": ["docs/**/*"],
       "outputExtensions": { ".md": ".js" }
     }
   ]
